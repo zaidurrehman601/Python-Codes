@@ -1,2 +1,2 @@
-# Python-for-AI
+# Python
 Practice material for PYthon 
